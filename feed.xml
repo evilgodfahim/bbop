@@ -6,8 +6,15 @@
     <atom:link href="https://bonikbarta.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Latest articles from Bonikbarta</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 02:56:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:04:38 GMT</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
+    <item>
+      <title><![CDATA[দুই দশক পর অস্ট্রেলিয়ার মূল ভূখণ্ডে ‘হোয়াইট ক্রিসমাস’?]]></title>
+      <link>https://bonikbarta.com/international/9PIptdrNv7h2lvaF/</link>
+      <description><![CDATA[জ্যেষ্ঠ আবহাওয়াবিদ জোনাথন হাও বলেন, এবারের বড়দিনে নিউ সাউথ ওয়েলসের কিছু এলাকার তাপমাত্রা লন্ডনের চেয়েও কম থাকতে পারে। তার ভাষায়, এটি ‘খুবই অস্বাভাবিক’ ঘটনা]]></description>
+      <pubDate>Fri, 25 Dec 2026 03:10:21 GMT</pubDate>
+      <guid isPermaLink="false">61a1062ba2948a9052724d4285aa74ef</guid>
+    </item>
     <item>
       <title><![CDATA[গঙ্গার পানি প্রবাহিত না হলে লাভ কার]]></title>
       <link>https://bonikbarta.com/editorial/wT6q0Bm31nWJeafs/</link>
@@ -427,13 +434,6 @@
       <description><![CDATA[প্রত্যক্ষদর্শীরা জানান, প্রায় ১০ মিনিট ধরে হামলা চলে। নিহতদের বয়স ১০ থেকে ৮৭ বছরের মধ্যে। আরো ৪০ জন হাসপাতালে ভর্তি, যাদের মধ্যে দুই পুলিশ সদস্যও রয়েছেন।]]></description>
       <pubDate>Mon, 15 Dec 2025 03:21:00 GMT</pubDate>
       <guid isPermaLink="false">cf37ce4fc23b8f2eb97d8c59c27d2a71</guid>
-    </item>
-    <item>
-      <title><![CDATA[১৬ বছরের নিচে সোশ্যাল মিডিয়া ব্যবহার নিষিদ্ধ করল অস্ট্রেলিয়া]]></title>
-      <link>https://bonikbarta.com/international/9A21KyEbJygFTdPV/</link>
-      <description><![CDATA[আইন অনুযায়ী টিকটক, ফেসবুক, ইনস্টাগ্রাম, ইউটিউব, স্ন্যাপচ্যাট, রেডিট, থ্রেডস, এক্স, কিক, ও টুইচ—কোনো প্ল্যাটফর্মই নাবালক অস্ট্রেলিয়ান ব্যবহারকারীর অ্যাকাউন্ট বা সক্রিয় রাখতে পারবে না। বয়স যাচাইয়ে ব্যবহৃত হবে মুখ শনাক্তকরণ প্রযুক্তি ও সরকারি পরিচয়পত্র।]]></description>
-      <pubDate>Wed, 10 Dec 2025 04:54:13 GMT</pubDate>
-      <guid isPermaLink="false">a134f2ae44071ef02e35519dba8de67a</guid>
     </item>
   </channel>
 </rss>
